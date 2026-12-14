@@ -1,7 +1,8 @@
 // Lê o arquivo .roz (somente leitura). Formato descoberto comparando o arquivo
 // com a exportação XML do mesmo horário; o que não foi mapeado é ignorado.
 (function (raiz) {
-  // início comum de cada objeto: três inteiros, identificador (8 bytes), 7 zeros e 02
+  // início comum de cada objeto: três inteiros, identificador (8 bytes), 7 zeros e um byte
+  // que quase sempre vale 02 (num professor do horário CETRG Brejinho Noite ele vale 00)
   const MARCA = [2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 1, 0];
   // bloco de tempo livre do professor: 10 dias de 32 posições
   const MARCA_TEMPO = [10, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 1];
@@ -24,7 +25,7 @@
 
     const objetos = [];
     for (let s = procurar(MARCA, 0, b.length); s >= 0; s = procurar(MARCA, s + 12, b.length)) {
-      if (b[s + 27] !== 2 || b.subarray(s + 20, s + 27).some(x => x)) continue;
+      if (b[s + 27] > 2 || b.subarray(s + 20, s + 27).some(x => x)) continue;
       const nome = cadeia(s + 28);
       const curto = cadeia(nome.fim);
       const hex = x => x.toString(16).padStart(2, '0');
