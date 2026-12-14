@@ -2,7 +2,7 @@
 
 Programa para montar horários escolares no navegador. Funciona sem instalação e sem servidor: os dados ficam só no computador de quem usa.
 
-**Abrir online:** https://brunojesuso88.github.io/Edunexus-Horarios/
+**Abrir online:** https://brunojesuso88.github.io/edunexus-horarios/
 
 Para usar sem internet, baixe os arquivos e abra `index.html` com dois cliques.
 
