@@ -1,0 +1,4 @@
+# horários e dados de escolas ficam fora do repositório
+*.roz
+*.xml
+*.json

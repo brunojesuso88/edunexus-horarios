@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Edunexus - Horários</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header id="titulo"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="#2f6fc4"/><rect x="7" y="8" width="8" height="7" rx="1.5" fill="#ffd34d"/><rect x="17" y="8" width="8" height="7" rx="1.5" fill="#fff"/><rect x="7" y="17" width="8" height="7" rx="1.5" fill="#fff"/><rect x="17" y="17" width="8" height="7" rx="1.5" fill="#6fd07c"/></svg><span id="nome">Edunexus - Horários</span></header>
+<nav id="abas"></nav>
+<div id="barra"></div>
+<main id="area">
+  <div class="vazio">
+    <p>Clique em <b>Novo</b> para começar do zero, ou em <b>Abrir</b> para escolher um arquivo .roz, um horário salvo ou o XML exportado.</p>
+    <div id="inicio"></div>
+  </div>
+</main>
+<footer id="rodape">
+  <div id="info"></div>
+  <div id="meio">
+    <div id="faixa"></div>
+    <div id="atalhos"></div>
+  </div>
+</footer>
+<section id="verificacao" hidden></section>
+<section id="distribuicao" hidden></section>
+<section id="assistente" hidden></section>
+<div id="status"><span id="resumo">Pronto</span><span>Edunexus - Horários</span></div>
+<input type="file" id="arquivo" accept=".roz,.xml,.json" hidden>
+<dialog id="janela"></dialog>
+<div id="menu" hidden></div>
+<div id="impressao" hidden></div>
+<script src="icones.js"></script>
+<script src="regras.js"></script>
+<script src="modelo.js"></script>
+<script src="roz.js"></script>
+<script src="cadastros.js"></script>
+<script src="gerador.js"></script>
+<script src="gerar.js"></script>
+<script src="verificacao.js"></script>
+<script src="distribuicao.js"></script>
+<script src="painel-distribuicao.js"></script>
+<script src="relatorio.js"></script>
+<script src="painel-assistente.js"></script>
+<script src="escola.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
